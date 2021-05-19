@@ -5,3 +5,7 @@ Welcome to the bc-csharp wiki!
 ## Topics on CMS, S/MIME and TSP
 
 [TSP Request Example](TSP-Request-Example)
+
+## Additional Information on CVEs
+
+[CVE-2020-15522](CVE-2020-15522)
