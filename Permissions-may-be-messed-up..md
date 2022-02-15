@@ -1,0 +1,1 @@
+I think the permissions might be messed up on your wiki.
