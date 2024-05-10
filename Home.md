@@ -9,3 +9,5 @@ Welcome to the bc-csharp wiki!
 ## Additional Information on CVEs
 
 [CVE-2020-15522](CVE-2020-15522)
+
+[CVE‐2024‐29857](CVE‐2024‐29857)
